@@ -1,0 +1,5 @@
+# Dependências Python (se necessário)
+# Adicione suas dependências aqui
+# Exemplo:
+# requests==2.31.0
+# boto3==1.34.0
